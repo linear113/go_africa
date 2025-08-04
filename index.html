@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 5 African Countries for Tourism</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .table-container {
+            overflow-x: auto;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            min-width: 1200px;
+        }
+        
+        th {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 20px 12px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 1em;
+            white-space: nowrap;
+        }
+        
+        td {
+            padding: 15px 12px;
+            border-bottom: 1px solid #f0f0f0;
+            vertical-align: top;
+            font-size: 0.9em;
+        }
+        
+        tr:hover {
+            background-color: #f8f9ff;
+            transform: scale(1.001);
+            transition: all 0.3s ease;
+        }
+        
+        .country-name {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 1.1em;
+            min-width: 120px;
+        }
+        
+        .rating {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            flex-direction: column;
+        }
+        
+        .stars {
+            color: #f39c12;
+            font-size: 1.1em;
+        }
+        
+        .rating-text {
+            font-size: 0.8em;
+            text-align: center;
+        }
+        
+        .price {
+            font-weight: bold;
+            color: #27ae60;
+            font-size: 1em;
+            text-align: center;
+        }
+        
+        .highlight {
+            background: linear-gradient(45deg, #667eea10, #764ba210);
+            border-left: 4px solid #667eea;
+            padding-left: 8px;
+        }
+        
+        .notes {
+            background: rgba(102, 126, 234, 0.1);
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 20px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .notes h3 {
+            color: #2c3e50;
+            margin-top: 0;
+        }
+        
+        .activity-icons {
+            display: flex;
+            gap: 5px;
+            flex-wrap: wrap;
+            margin-bottom: 8px;
+        }
+        
+        .icon {
+            background: #667eea;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 15px;
+            font-size: 0.8em;
+            font-weight: 500;
+        }
+        
+        .cost-breakdown {
+            font-size: 0.85em;
+            line-height: 1.4;
+        }
+        
+        .cost-item {
+            margin-bottom: 3px;
+            color: #555;
+        }
+        
+        .beauty-text {
+            font-size: 0.9em;
+            line-height: 1.3;
+        }
+        
+        .food-text {
+            font-size: 0.9em;
+            line-height: 1.3;
+        }
+        
+        .warning {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        .excellent {
+            color: #27ae60;
+            font-weight: bold;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+                margin: 10px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            th, td {
+                padding: 10px 6px;
+                font-size: 0.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌍 Top 5 African Countries for Tourism</h1>
+        
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Country</th>
+                        <th>Safety Rating</th>
+                        <th>Beauty & Diversity</th>
+                        <th>Key Activities</th>
+                        <th>Activity Costs (USD)</th>
+                        <th>Food Culture</th>
+                        <th>Accommodation Cost/Night</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="country-name">🇿🇦 South Africa</td>
+                        <td>
+                            <div class="rating">
+                                <span class="stars">★★★☆☆</span>
+                                <span class="rating-text warning">Moderate Risk</span>
+                                <span class="rating-text">(High crime rates in cities)</span>
+                            </div>
+                        </td>
+                        <td class="beauty-text">Exceptional diversity: Garden Route beaches, Drakensberg mountains, wine regions, urban centers</td>
+                        <td>
+                            <div class="activity-icons">
+                                <span class="icon">🦁 Big 5 Safari</span>
+                                <span class="icon">🏖️ Beaches</span>
+                                <span class="icon">🍷 Wine Tours</span>
+                                <span class="icon">🏛️ Heritage Sites</span>
+                            </div>
+                        </td>
+                        <td class="cost-breakdown">
+                            <div class="cost-item">Safari: $80-300/day</div>
+                            <div class="cost-item">Wine tours: $30-60/day</div>
+                            <div class="cost-item">Cape Town tour: $40-80/day</div>
+                            <div class="cost-item">Shark cage diving: $120-180</div>
+                            <div class="cost-item">Garden Route: $60-120/day</div>
+                        </td>
+                        <td class="food-text">Braai culture, Cape Malay cuisine, excellent wines, biltong, bobotie</td>
+                        <td class="price">$35-110 USD</td>
+                    </tr>
+                    
+                    <tr class="highlight">
+                        <td class="country-name">🇰🇪 Kenya</td>
+                        <td>
+                            <div class="rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-text">Good overall</span>
+                                <span class="rating-text">(Tourist areas safe)</span>
+                            </div>
+                        </td>
+                        <td class="beauty-text">Iconic savannas, Great Rift Valley, pristine beaches, Mount Kenya, flamingo lakes</td>
+                        <td>
+                            <div class="activity-icons">
+                                <span class="icon">🦓 Masai Mara</span>
+                                <span class="icon">🏖️ Coastal Resorts</span>
+                                <span class="icon">🏔️ Mountain Trekking</span>
+                                <span class="icon">🏺 Maasai Culture</span>
+                            </div>
+                        </td>
+                        <td class="cost-breakdown">
+                            <div class="cost-item">Masai Mara safari: $150-400/day</div>
+                            <div class="cost-item">Beach activities: $20-50/day</div>
+                            <div class="cost-item">Mt Kenya trek: $200-350/day</div>
+                            <div class="cost-item">Cultural visits: $30-60/day</div>
+                            <div class="cost-item">Hot air balloon: $350-450</div>
+                        </td>
+                        <td class="food-text">Nyama choma, ugali, pilau, Swahili coastal cuisine, chai culture</td>
+                        <td class="price">$30-95 USD</td>
+                    </tr>
+                    
+                    <tr>
+                        <td class="country-name">🇹🇿 Tanzania</td>
+                        <td>
+                            <div class="rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-text">Good for tourists</span>
+                                <span class="rating-text">(Safe in tourist areas)</span>
+                            </div>
+                        </td>
+                        <td class="beauty-text">Serengeti plains, Kilimanjaro, pristine Zanzibar beaches, Ngorongoro Crater</td>
+                        <td>
+                            <div class="activity-icons">
+                                <span class="icon">🦁 Serengeti Safari</span>
+                                <span class="icon">🏔️ Kilimanjaro</span>
+                                <span class="icon">🏝️ Zanzibar</span>
+                                <span class="icon">🏛️ Stone Town</span>
+                            </div>
+                        </td>
+                        <td class="cost-breakdown">
+                            <div class="cost-item">Serengeti safari: $200-500/day</div>
+                            <div class="cost-item">Kilimanjaro climb: $1200-2500 total</div>
+                            <div class="cost-item">Zanzibar activities: $25-80/day</div>
+                            <div class="cost-item">Stone Town tour: $20-40/day</div>
+                            <div class="cost-item">Spice tour: $25-45</div>
+                        </td>
+                        <td class="food-text">Pilau, fresh seafood, Zanzibari spices, ugali, Arabic-influenced cuisine</td>
+                        <td class="price">$30-140 USD</td>
+                    </tr>
+                    
+                    <tr class="highlight">
+                        <td class="country-name">🇳🇦 Namibia</td>
+                        <td>
+                            <div class="rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text excellent">Very Safe</span>
+                                <span class="rating-text">(One of Africa's safest)</span>
+                            </div>
+                        </td>
+                        <td class="beauty-text">Namib Desert dunes, Skeleton Coast, Etosha wildlife, dramatic landscapes</td>
+                        <td>
+                            <div class="activity-icons">
+                                <span class="icon">🏜️ Desert Safari</span>
+                                <span class="icon">🦏 Etosha Wildlife</span>
+                                <span class="icon">🏖️ Skeleton Coast</span>
+                                <span class="icon">⭐ Stargazing</span>
+                            </div>
+                        </td>
+                        <td class="cost-breakdown">
+                            <div class="cost-item">Desert tours: $80-200/day</div>
+                            <div class="cost-item">Etosha safari: $60-150/day</div>
+                            <div class="cost-item">Sossusvlei: $40-80/day</div>
+                            <div class="cost-item">Skeleton Coast: $120-300/day</div>
+                            <div class="cost-item">Scenic flights: $200-400</div>
+                        </td>
+                        <td class="food-text">German influences, game meat, traditional Herero cuisine, excellent beef</td>
+                        <td class="price">$45-130 USD</td>
+                    </tr>
+                    
+                    <tr>
+                        <td class="country-name">🇬🇭 Ghana</td>
+                        <td>
+                            <div class="rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text excellent">Very Safe</span>
+                                <span class="rating-text">(Stable democracy)</span>
+                            </div>
+                        </td>
+                        <td class="beauty-text">Atlantic coastline, lush forests, Volta Lake, historic castles, vibrant cities</td>
+                        <td>
+                            <div class="activity-icons">
+                                <span class="icon">🏰 Slave Castles</span>
+                                <span class="icon">🏖️ Beaches</span>
+                                <span class="icon">🌳 Forest Reserves</span>
+                                <span class="icon">🎭 Cultural Sites</span>
+                            </div>
+                        </td>
+                        <td class="cost-breakdown">
+                            <div class="cost-item">Castle tours: $15-30/day</div>
+                            <div class="cost-item">Beach activities: $10-25/day</div>
+                            <div class="cost-item">Forest walks: $20-40/day</div>
+                            <div class="cost-item">Cultural tours: $25-50/day</div>
+                            <div class="cost-item">Kente weaving: $20-35</div>
+                        </td>
+                        <td class="food-text">Jollof rice, banku, fufu, fresh seafood, palm wine, rich stews</td>
+                        <td class="price">$20-70 USD</td>
+                    </tr>
+                    
+                    <tr class="highlight">
+                        <td class="country-name">🇷🇼 Rwanda</td>
+                        <td>
+                            <div class="rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text excellent">Very Safe</span>
+                                <span class="rating-text">(Remarkably secure)</span>
+                            </div>
+                        </td>
+                        <td class="beauty-text">Volcanoes National Park, pristine lakes, rolling hills, mountain gorillas</td>
+                        <td>
+                            <div class="activity-icons">
+                                <span class="icon">🦍 Gorilla Trekking</span>
+                                <span class="icon">🐵 Golden Monkeys</span>
+                                <span class="icon">🏛️ Genocide Memorial</span>
+                                <span class="icon">🌋 Volcano Hiking</span>
+                            </div>
+                        </td>
+                        <td class="cost-breakdown">
+                            <div class="cost-item">Gorilla permits: $1500</div>
+                            <div class="cost-item">Golden monkey: $100</div>
+                            <div class="cost-item">Volcano hike: $75-150/day</div>
+                            <div class="cost-item">Lake Kivu: $30-60/day</div>
+                            <div class="cost-item">City tours: $25-45/day</div>
+                        </td>
+                        <td class="food-text">Ubugali, inyama n'amaru, fresh fish, Rwandan coffee, banana beer</td>
+                        <td class="price">$40-120 USD</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="notes">
+            <h3>💡 Important Notes:</h3>
+            <ul>
+                <li><strong>Accommodation prices</strong> are for mid-range, clean hotels/lodges per person per night (double occupancy)</li>
+                <li><strong>Activity costs</strong> include guide fees and park entries but exclude transportation</li>
+                <li><strong>South Africa safety:</strong> High crime rates in cities like Johannesburg and Cape Town require extra precautions</li>
+                <li><strong>Rwanda gorilla permits:</strong> Must be booked well in advance (6+ months)</li>
+                <li><strong>Best times to visit:</strong> Dry seasons (June-September) for most countries</li>
+                <li><strong>Budget tip:</strong> Ghana offers excellent value for cultural experiences</li>
+            </ul>
+        </div>
+        
+        <div class="notes">
+            <h3>🏆 Quick Recommendations:</h3>
+            <ul>
+                <li><strong>Safest Options:</strong> Rwanda, Namibia, Ghana - excellent security records</li>
+                <li><strong>Best Value:</strong> Ghana - affordable with rich cultural heritage</li>
+                <li><strong>Classic Safari:</strong> Kenya (Masai Mara) or Tanzania (Serengeti)</li>
+                <li><strong>Unique Experiences:</strong> Rwanda (gorillas), Namibia (desert landscapes)</li>
+                <li><strong>Beach + Culture:</strong> Ghana (coastal castles) or Tanzania (Zanzibar)</li>
+                <li><strong>Most Challenging Safety:</strong> South Africa - amazing diversity but requires vigilance</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
